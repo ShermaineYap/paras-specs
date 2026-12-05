@@ -34,6 +34,10 @@ A river reading like "89.00 m" means nothing in your own room. Nobody can pictur
 4. **Lift the lowest thing first.** One item glows amber, with a dotted line up to its pin on the cabinet. Grab, carry, release: it snaps green and the next one lights up. An edge arrow and a splash point to anything behind you.
 5. **Mains off, and done.** The water drains, the rain turns to morning birds, and one line says "5 of 5 above water".
 
+**It's your room, not a game level.** The living room in the preview is a stand-in, because this hackathon runs in Lens Studio's preview. On real glasses the water is drawn through the room you're standing in, and what you take away is a plan for your own home: what to move, in which order, at which river level.
+
+**The gap it closes:** a flood warning is a river reading in metres. Waterline turns it into something you can act on: where the water reaches on your body, which of your things it floods, and what to lift first.
+
 **Why glasses:** the water is drawn at real size against your body and furniture, it answers your head every frame, and only one cue shows at a time, where you're already looking.
 
 ## How I built it
@@ -61,6 +65,8 @@ A river reading like "89.00 m" means nothing in your own room. Nobody can pictur
 - **Say what's simulated.** The room, my belongings and the levels are stand-ins; the water height, the depth on your body and lowest-first are built for real.
 
 ## What's next for Waterline
+To go from this preview to real life, in order: find the real floor so heights are true; remember the things you tag in your own home; read the public JPS river gauge and calibrate once by pinching the mark the last flood left on your wall; and put the mains switch first, while everything is dry.
+
 These are "feel unproven" items that only real glasses and a real room can answer:
 - finding the real floor height
 - recognising real belongings and remembering them
@@ -68,4 +74,4 @@ These are "feel unproven" items that only real glasses and a real room can answe
 - what happens when you bend at Danger
 - reading the cues on the SPECS display
 
-The real order should also switch off the mains first, while everything is dry. After that, I'd try it with families in Bentong before the next monsoon.
+After that, I'd try it with families in Bentong before the next monsoon.

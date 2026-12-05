@@ -14,7 +14,7 @@ A Lens for Snap SPECS, built for Devpost's **Learn AR with SPECS**, Round 2 (Nov
 |---|---|
 | **Design** (a complete, coherent product) | [The flow](#the-flow), [Design decisions](#design-decisions), [How the design changed](#how-the-design-changed-five-rounds-of-design-notes) |
 | **Technical implementation** (CLAD, Lens Studio, MCP) | [How it was built](#how-it-was-built), [LEAF results](#done-criteria-and-leaf-results), [`devpost/leaf-results.md`](devpost/leaf-results.md), [`devpost/leaf-log.txt`](devpost/leaf-log.txt) |
-| **Innovation / idea** | [Why it belongs on glasses](#why-it-belongs-on-glasses), [The real problem](#the-real-problem-bentong-pahang) |
+| **Innovation / idea** | [Who it's for, and the gap it closes](#who-its-for-and-the-gap-it-closes), [Why it belongs on glasses](#why-it-belongs-on-glasses), [From this preview to real glasses](#from-this-preview-to-real-glasses) |
 | **Presentation** | The video, the [gallery](#gallery), [What is simulated](#what-is-simulated) |
 
 **What it uses on SPECS:** the head pose every frame (the ring under your head, the body word, the underwater state), Spectacles Interaction Kit interactables (pinch to tag, grab, carry and release with a snap), content at real height in centimetres, one-shot sounds placed at the item or switch they point to, and UI Kit panels shown one at a time. In the preview every pinch and grab comes from the mouse or LEAF's simulated hand, and no sound was checked by ear ([What is simulated](#what-is-simulated)).
@@ -30,9 +30,22 @@ I'm from Bentong. In December 2021 the floods came at night.
 
 A river reading like "89.00 m" means nothing in your own room. Nobody can picture where 1.5 m reaches until they see it against their own sofa and their own body, and by the night of the flood it is too late to plan what to lift first.
 
+## Who it's for, and the gap it closes
+
+**For:** a family in a flood-prone town like Bentong, and most of all the one person at home who would have to move everything.
+
+| The gap today | How Waterline closes it |
+|---|---|
+| The warning is a river reading in metres above sea level. It says nothing about your room. | The water is drawn in your room at its height, and the tag turns it into a body word: "up to your hips". |
+| You only find out what gets wet when it is already wet. | Each level shows which of your things it floods: 2, 3 or 5. |
+| On the night there is no time to think about order. | You rehearse the order on a dry day: lowest first, one item at a time. |
+| A leaflet is read once and forgotten. | You do it with your body, in the place it will happen, and can try the next level up. |
+
 ## The flow
 
 Waterline is something you walk through **on a dry day, before the alert**, to see the water and plan the order. On real glasses it would stay quiet in the background until then.
+
+**It is your room, not a game level.** The living room in the preview is a stand-in, because the hackathon runs in Lens Studio's preview with no glasses. On real glasses nothing is built around you: the water is drawn through the room you are standing in, against your own furniture. What you take away is a plan for your own home: which things to move, in which order, at which river level.
 
 1. **Tag what you'd save.** "Look down. Pinch the things you'd save." You pinch each belonging once; a small tick appears and fades.
 2. **Choose a level.** A card with three big buttons, named after the levels on the Sungai Bentong river gauge: **Alert 30 cm, Warning 80 cm, Danger 150 cm**. Each level floods a different list: 2, 3 or 5 belongings.
@@ -114,6 +127,20 @@ Before that, reading the draft brief, I made two changes before approving it: I 
 - **Reading the cues.** Real hand tracking, how the depth tag, arrows and card read on the SPECS display, and whether the dark plate shows at all.
 - **Comfort.** Comfort over a couple of minutes of turning and walking, and whether the tag's lag and the card's 1 s wait feel calm or slow.
 - **The order.** Safety advice is to switch off the mains while everything is still dry ([TNB flood safety tips](https://www.tnb.com.my/floodsafetytips/)). The Lens puts the switch last, as the ending, which is a known limit of this version.
+
+## From this preview to real glasses
+
+What each stand-in becomes, and what it would take:
+
+| In the preview | On real glasses | What it needs |
+|---|---|---|
+| A built living room | Your own room | The glasses finding the real floor, so heights are true |
+| Five stand-in belongings | The things you pinch once in your own home | Remembering tagged spots between sessions |
+| Three sample levels | The level your own river gauge is at | The public JPS gauge feed, plus one calibration: pinching the mark the last flood left on your wall |
+| A snap onto a pin | You really lift the thing | Knowing the item has moved, or a pinch to confirm |
+| Mains switch last | Mains off first, while everything is dry | Reordering the steps |
+
+None of these is built or tested here. They are the next steps, in the order I would take them.
 
 ## How it was built
 

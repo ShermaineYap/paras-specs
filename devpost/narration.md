@@ -1,6 +1,6 @@
 # Waterline: video plan and narration (under 3 minutes)
 
-About 280 words, so it fits in about 2:30 at a calm pace with room for pauses. Change any words that don't sound like you. Record in QuickTime (File → New Audio Recording), in a quiet room, phone face down. Leave a short pause at each line break.
+About 300 words, so it fits in about 2:30 at a calm pace with room for pauses. Change any words that don't sound like you. Record in QuickTime (File → New Audio Recording), in a quiet room, phone face down. Leave a short pause at each line break.
 
 Every beat has a small section label in the top-left corner and one caption line at the bottom. The Lens is on screen from the first second.
 
@@ -13,8 +13,9 @@ Up to my chin.
 **[0:12–0:32] Label: "Bentong, Pahang". The room at Danger; captions carry the sources.**
 I'm Shermaine, from Bentong, Pahang.
 In December 2021, one resident in Kampung Kemansur said the water rose to one and a half metres inside her house.
-A river reading means nothing in your own room.
+The flood warning is a river reading. It means nothing in your own room.
 So I made Waterline, to see the water before it comes.
+This room is a stand-in. On real glasses, it's your own.
 
 **[0:32–1:35] Label: "One uncut run, Alert". The whole run at Alert, no cuts.**
 On a dry day, I look down and pinch the things I'd save.
@@ -29,7 +30,7 @@ The water drains, the rain turns into birds, and the Lens gets out of the way.
 **[1:35–1:55] Label: "Danger, 150 cm". Crouch under the surface; the levels card.**
 At Danger, five things are under water, and the plug is down at my feet.
 If I bend, my eyes go under.
-That's why there are three levels: move things at Alert.
+That's the plan I take away: move things at Alert.
 
 **[1:55–2:25] Label: "How I built it". The brief, Claude Code with Lens Studio and the MCP connected, the LEAF panel, then before-and-after rooms.**
 I planned it with the plan-lens skill. CLAD built it in Lens Studio through the Lens Studio MCP, and LEAF tests every done criterion.
