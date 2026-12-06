@@ -39,11 +39,12 @@ export class WaterlineC5EndingScenario extends Scenario {
       const summary = hud.getSummaryText()
       print(`[C5] summary shown ${(getTime() - tPress).toFixed(2)} s after the pinch: "${summary}"`)
       expect(tShow >= 0, "summary line shows").toBe(true)
-      expect(/^\d+ of \d+ above water, \d+:\d\d$/.test(summary), `summary format ("${summary}")`).toBe(true)
+      expect(summary, "the ending line is the take-away plan (no time, no score)").toBe("At Alert, move 2 things first: plug, school bag.")
       const tHide = await waitUntil(() => !hud.isSummaryVisible(), 6)
       const shownFor = tHide
       print(`[C5] summary hid after ${shownFor.toFixed(2)} s on screen`)
       expect(tHide >= 0, "summary line hides").toBe(true)
+      expect(shownFor > 3.7 && shownFor < 4.3, `on screen about 4 s (${shownFor.toFixed(2)} s)`).toBe(true)
 
       const wait = 9 - (getTime() - tPress)
       if (wait > 0) await sleep(wait * 1000)

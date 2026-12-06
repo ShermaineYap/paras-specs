@@ -111,8 +111,9 @@ export class WaterlineHudUI extends BaseScriptComponent {
     this.depthText = this.addLine(this.lastContent, "Water here: 150 cm, up to your chin", "Headline2", 85 * k, 16 * k, 2.2 * k, this.depthTextColor)
     this.depthPlate = this.lastPlate
 
-    this.summaryRoot = this.makePanel("SummaryLine", new vec3(0, -4, -this.summaryDistanceCm), 24, 3.2)
-    this.summaryText = this.addLine(this.lastContent, "", "HeadlineXL", 95, 20, 3.0, new vec4(1, 1, 1, 1))
+    this.summaryRoot = this.makePanel("SummaryLine", new vec3(0, -4, -this.summaryDistanceCm), 30, 6.0)
+    this.summaryText = this.addLine(this.lastContent, "", "Headline1", 95, 28, 5.6, new vec4(1, 1, 1, 1))
+    this.summaryText.horizontalOverflow = HorizontalOverflow.Wrap // the plan sentence is longer than the old score line
     this.summaryPlate = this.lastPlate
 
     const hk = 0.8

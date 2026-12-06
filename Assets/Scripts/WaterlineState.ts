@@ -85,12 +85,29 @@ export function nextItem<T extends ItemInfo>(items: T[], levelCm: number): T | n
   return open[0]
 }
 
-/** "5 of 5 above water, 1:48" */
-export function summaryLine(saved: number, total: number, seconds: number): string {
-  const s = Math.max(0, Math.round(seconds))
-  const m = Math.floor(s / 60)
-  const r = s % 60
-  return `${saved} of ${total} above water, ${m}:${r < 10 ? "0" : ""}${r}`
+/** Short, spoken names for the ending line ("plug", not "Extension plug"). */
+const SHORT_NAMES: {[displayName: string]: string} = {
+  "Extension plug": "plug",
+  "School bag": "school bag",
+  "Rice cooker": "rice cooker",
+  "Photo album": "photo album",
+  "IC and document folder": "IC folder",
+}
+
+export function shortItemName(displayName: string): string {
+  return SHORT_NAMES[displayName] || displayName.toLowerCase()
+}
+
+/**
+ * The ending line: the plan to take away, with no time and no score (round 6).
+ * "At Alert, move 2 things first: plug, school bag." — N is everything flagged at that level;
+ * the names are the first two to move (lowest first).
+ */
+export function planLine(levelName: string, flaggedLowestFirst: string[]): string {
+  const n = flaggedLowestFirst.length
+  if (n === 0) return `At ${levelName}, nothing needs moving.`
+  const first = flaggedLowestFirst.slice(0, 2).map(shortItemName).join(", ")
+  return `At ${levelName}, move ${n} ${n === 1 ? "thing" : "things"} first: ${first}.`
 }
 
 /** Smoothstep easing used by the rise/drain animation. */

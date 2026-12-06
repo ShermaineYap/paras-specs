@@ -17,7 +17,7 @@ import {WaterlineSwitch} from "./WaterlineSwitch"
 import {WaterlineAudio} from "./WaterlineAudio"
 import {WaterlineLevelCardUI} from "./WaterlineLevelCardUI"
 import {WaterlineHudUI} from "./WaterlineHudUI"
-import {flaggedItems, nextItem, summaryLine} from "./WaterlineState"
+import {flaggedItems, nextItem, planLine} from "./WaterlineState"
 
 /** The room is authored with its floor at this world Y (eyes at 0 in the preview). */
 const AUTHORED_FLOOR_Y = -160
@@ -124,6 +124,7 @@ export class WaterlineMain extends BaseScriptComponent {
   private timer = 0
   private anchored = false
   private pendingNextAt = -1
+  private levelName = ""
   private cardPending = false
   private cardTicksGoneAt = -1
   private awakeAt = 0
@@ -320,6 +321,7 @@ export class WaterlineMain extends BaseScriptComponent {
   private chooseLevel(index: number): void {
     if (this.state !== "choose") return
     this.levelCm = this.levelHeights()[index]
+    this.levelName = this.levelNames()[index]
     this.levelCard.hide()
     this.flagged = flaggedItems(this.items, this.levelCm)
     this.log(`level ${this.levelNames()[index]} ${this.levelCm} cm flags [${this.getFlaggedNames().join(", ")}]`)
@@ -400,8 +402,9 @@ export class WaterlineMain extends BaseScriptComponent {
       this.lightNext()
     }
     if (this.state === "draining" && !this.water.isAnimating()) {
-      const saved = this.flagged.filter((b) => b.safe).length
-      this.hud.showSummary(summaryLine(saved, this.flagged.length, this.runSeconds))
+      // the plan to take away (round 6): no time, no score
+      const lowestFirst = [...this.flagged].sort((a, b) => a.heightCm - b.heightCm).map((b) => b.displayName)
+      this.hud.showSummary(planLine(this.levelName, lowestFirst))
       this.log(`summary: ${this.hud.getSummaryText()}`)
       this.timer = 0
       this.setState("summary")

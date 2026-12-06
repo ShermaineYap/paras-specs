@@ -699,3 +699,165 @@ I 17:37:28.829 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:84] [Pl
 I 17:37:28.830 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:89] I [DefaultLeafScenarioManager] [ 71.982s]PASSED: playthrough
 I 17:37:28.830 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:89] I [DefaultLeafScenarioManager] [ 71.982s][playthrough] PASSED
 I 17:37:28.834 ${CONFIG_DIR}/Bundle/Plugins/[ChatTool] LEAF Plugin@5.23.0@362f6c78a8b5e47e6431049afb6a7109/dist/main.js:805 log] [LeafPlugin][PluginViewModel] ✅ Scenario playthrough completed successfully.
+
+
+######## Round 6 (6 December 2026): the ending line is now the take-away plan ########
+The summary "N of N above water, m:ss" was replaced by "At <level>, move <N> things first: <first two items>."
+Only c5-ending (which reads the summary) and the Alert playthrough were re-run; the blocks above are round 5.
+
+==================== c5-ending (round 6) ====================
+I 14:52:21.630 Lens has been reset
+I 14:52:21.669 Lens has been reset
+I 14:52:23.129 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:89] I [DefaultLeafScenarioManager] [  0.303s]Register scenario: c5b-quiet-before-level
+I 14:52:23.129 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:89] I [DefaultLeafScenarioManager] [  0.303s]Register scenario: c1-levels
+I 14:52:23.129 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:89] I [DefaultLeafScenarioManager] [  0.303s]Register scenario: c2-body
+I 14:52:23.129 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:89] I [DefaultLeafScenarioManager] [  0.303s]Register scenario: c3-one-thing
+I 14:52:23.129 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:89] I [DefaultLeafScenarioManager] [  0.303s]Register scenario: c4-snap
+I 14:52:23.129 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:89] I [DefaultLeafScenarioManager] [  0.303s]Register scenario: c5-ending
+I 14:52:23.129 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:89] I [DefaultLeafScenarioManager] [  0.303s]Register scenario: playthrough
+I 14:52:23.131 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] found 5 belongings
+I 14:52:24.174 ${CONFIG_DIR}/Bundle/Plugins/[ChatTool] LEAF Plugin@5.23.0@362f6c78a8b5e47e6431049afb6a7109/dist/main.js:805 log] [LeafPlugin][PluginViewModel] Running scenario: c5-ending
+I 14:52:24.551 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:89] I [DefaultLeafScenarioManager] [  0.000s]RUNS: c5-ending with args: []
+I 14:52:24.551 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:89] I [DefaultLeafScenarioManager] [  0.003s]Running with runner config: {"__leaf__log_level":"INFO","__leaf__timeout_secs":"600","__leaf__diagnostic_policy":"fallback","__leaf__diagnostic_report_duration_ms":"0"}
+I 14:52:26.718 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] tagged Extension plug
+I 14:52:27.113 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] tagged School bag
+I 14:52:27.459 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] tagged Rice cooker
+I 14:52:27.823 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] tagged Photo album
+I 14:52:28.150 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] tagged IC and document folder
+I 14:52:28.150 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] state tagging -> choose
+I 14:52:31.056 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] river-alert card shown
+I 14:52:31.500 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] level Alert 30 cm flags [Extension plug, School bag]
+I 14:52:31.500 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] state choose -> rising
+I 14:52:35.613 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] next: Extension plug
+I 14:52:35.614 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] state rising -> lifting
+I 14:52:41.095 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] released Extension plug 91.8 cm from its safe spot
+I 14:52:44.891 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] released Extension plug 34.8 cm from its safe spot
+I 14:52:48.678 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] released Extension plug 0.0 cm from its safe spot
+I 14:52:49.686 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] next: School bag
+I 14:52:55.904 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] released School bag 89.1 cm from its safe spot
+I 14:52:59.707 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] released School bag 29.1 cm from its safe spot
+I 14:53:03.417 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] released School bag 0.0 cm from its safe spot
+I 14:53:04.466 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] state lifting -> allSafe
+I 14:53:06.185 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] state allSafe -> draining
+I 14:53:08.899 [Preview 1] [Assets/Tests/WaterlineC5EndingScenario.ts:35] [C5] drained to the floor 3.08 s after the switch pinch (level now 0.36 cm)
+I 14:53:09.128 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] summary: At Alert, move 2 things first: plug, school bag.
+I 14:53:09.128 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] state draining -> summary
+I 14:53:09.128 [Preview 1] [Assets/Tests/WaterlineC5EndingScenario.ts:40] [C5] summary shown 3.31 s after the pinch: "At Alert, move 2 things first: plug, school bag."
+I 14:53:13.108 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] state summary -> choose
+I 14:53:13.109 [Preview 1] [Assets/Tests/WaterlineC5EndingScenario.ts:45] [C5] summary hid after 3.98 s on screen
+I 14:53:14.837 [Preview 1] [Assets/Tests/WaterlineC5EndingScenario.ts:52] [C5] 9.02 s after the pinch, visible Lens elements: [LevelCard]
+I 14:53:14.837 [Preview 1] [Assets/Tests/WaterlineC5EndingScenario.ts:54] [C5] PASS
+I 14:53:14.841 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:89] I [DefaultLeafScenarioManager] [ 50.293s]PASSED: c5-ending
+I 14:53:14.841 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:89] I [DefaultLeafScenarioManager] [ 50.293s][c5-ending] PASSED
+I 14:53:14.844 ${CONFIG_DIR}/Bundle/Plugins/[ChatTool] LEAF Plugin@5.23.0@362f6c78a8b5e47e6431049afb6a7109/dist/main.js:805 log] [LeafPlugin][PluginViewModel] ✅ Scenario c5-ending completed successfully.
+
+==================== playthrough: level=Alert (round 6) ====================
+I 14:53:28.349 Lens has been reset
+I 14:53:28.385 Lens has been reset
+I 14:53:29.600 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:89] I [DefaultLeafScenarioManager] [  0.358s]Register scenario: c5b-quiet-before-level
+I 14:53:29.601 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:89] I [DefaultLeafScenarioManager] [  0.359s]Register scenario: c1-levels
+I 14:53:29.601 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:89] I [DefaultLeafScenarioManager] [  0.359s]Register scenario: c2-body
+I 14:53:29.601 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:89] I [DefaultLeafScenarioManager] [  0.359s]Register scenario: c3-one-thing
+I 14:53:29.601 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:89] I [DefaultLeafScenarioManager] [  0.359s]Register scenario: c4-snap
+I 14:53:29.602 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:89] I [DefaultLeafScenarioManager] [  0.360s]Register scenario: c5-ending
+I 14:53:29.602 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:89] I [DefaultLeafScenarioManager] [  0.360s]Register scenario: playthrough
+I 14:53:29.606 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] found 5 belongings
+I 14:53:30.704 ${CONFIG_DIR}/Bundle/Plugins/[ChatTool] LEAF Plugin@5.23.0@362f6c78a8b5e47e6431049afb6a7109/dist/main.js:805 log] [LeafPlugin][PluginViewModel] Running scenario: playthrough
+I 14:53:31.219 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:89] I [DefaultLeafScenarioManager] [  0.000s]RUNS: playthrough with args: [(level: Alert), (stopAt: none), (view: none)]
+I 14:53:31.220 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:89] I [DefaultLeafScenarioManager] [  0.002s]Running with runner config: {"__leaf__log_level":"INFO","__leaf__timeout_secs":"600","__leaf__diagnostic_policy":"fallback","__leaf__diagnostic_report_duration_ms":"0"}
+I 14:53:31.227 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:56] [Play] ===== first-time playthrough at Alert (stopAt=none) =====
+I 14:53:31.227 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:57] [Play] pace model: turn 120°/s, walk 1 m/s, react 0.6 s, search +1.5 s
+I 14:53:32.408 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:414] [Play] t=0.1s checkpoint start: drawn [StartHint, StartChevron]
+I 14:53:33.601 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:414] [Play] t=1.3s checkpoint looked-down: drawn [StartHint]
+I 14:53:33.623 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:393] [Play] t=1.3s REACH pinch Extension plug: 97 cm away, 2 cm above the floor (eyes at 160 cm)
+I 14:53:33.944 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] tagged Extension plug
+I 14:53:34.187 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:414] [Play] t=1.9s checkpoint tag1: drawn [Tick:Extension plug]
+I 14:53:34.602 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:393] [Play] t=2.3s REACH pinch School bag: 121 cm away, 30 cm above the floor (eyes at 160 cm)
+I 14:53:34.715 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] tagged School bag
+I 14:53:35.339 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:393] [Play] t=3.0s REACH pinch Rice cooker: 109 cm away, 50 cm above the floor (eyes at 160 cm)
+I 14:53:35.456 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] tagged Rice cooker
+I 14:53:36.092 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:414] [Play] t=3.8s checkpoint tagged-low: drawn [StartChevron, Tick:School bag, Tick:Rice cooker]
+I 14:53:36.100 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:122] [Play] t=3.8s 2 more to tag, out of view; the edge cue (side) points to them
+I 14:53:37.730 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:393] [Play] t=5.4s REACH pinch Photo album: 90 cm away, 98 cm above the floor (eyes at 160 cm)
+I 14:53:37.859 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] tagged Photo album
+I 14:53:38.773 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:393] [Play] t=6.5s REACH pinch IC and document folder: 84 cm away, 102 cm above the floor (eyes at 160 cm)
+I 14:53:38.880 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] tagged IC and document folder
+I 14:53:38.880 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] state tagging -> choose
+I 14:53:39.500 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:379] [Play] t=7.2s STEP tagging (5 pinches): 7.2 s (at 7.2 s)
+I 14:53:39.528 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:414] [Play] t=7.2s checkpoint tagged-all: drawn [Tick:Photo album, Tick:IC and document folder]
+I 14:53:41.796 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] river-alert card shown
+I 14:53:41.797 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:143] [Play] t=9.5s the river-alert card appeared 2.3 s after the fifth pinch
+I 14:53:43.014 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:379] [Play] t=10.7s STEP finding the river-alert card: 3.5 s (at 10.7 s)
+I 14:53:43.045 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:414] [Play] t=10.7s checkpoint card: drawn [LevelCard]
+I 14:53:43.655 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:393] [Play] t=11.3s REACH press Alert: 79 cm away, 122 cm above the floor (eyes at 160 cm)
+I 14:53:43.776 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] level Alert 30 cm flags [Extension plug, School bag]
+I 14:53:43.777 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] state choose -> rising
+I 14:53:43.962 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:379] [Play] t=11.7s STEP choosing a level (Alert): 0.9 s (at 11.7 s)
+I 14:53:44.908 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:414] [Play] t=12.5s checkpoint rising: drawn [Water, Ring, DepthTag]
+I 14:53:45.930 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:414] [Play] t=13.6s checkpoint half: drawn [Water, Ring, DepthTag]
+I 14:53:47.820 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] next: Extension plug
+I 14:53:47.820 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] state rising -> lifting
+I 14:53:47.872 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:379] [Play] t=15.5s STEP water rising to 30 cm: 3.9 s (at 15.5 s)
+I 14:53:47.949 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:414] [Play] t=15.6s checkpoint risen: drawn [Water, Ring, DepthTag, EdgeArrow, DottedLine, Outline:Extension plug, Pin:Extension plug]
+I 14:53:48.572 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:224] [Play] t=16.2s Extension plug is out of view; the edge cue (side) points to it
+I 14:53:48.648 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:414] [Play] t=16.3s checkpoint lift1-find: drawn [Water, Ring, DepthTag, EdgeArrow, DottedLine, Outline:Extension plug, Pin:Extension plug]
+I 14:53:51.105 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:414] [Play] t=18.7s checkpoint lift1-at-item: drawn [Water, Ring, DottedLine, Outline:Extension plug, Pin:Extension plug]
+I 14:53:51.109 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:393] [Play] t=18.7s REACH grab Extension plug: 70 cm away, 2 cm above the floor (eyes at 160 cm)
+I 14:53:53.262 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] released Extension plug 160.8 cm from its safe spot
+I 14:53:54.892 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:414] [Play] t=22.5s checkpoint lift1-carrying: drawn [Water, Ring, DepthTag, EdgeArrow, DottedLine, Outline:Extension plug, Pin:Extension plug]
+I 14:53:57.112 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] released Extension plug 112.8 cm from its safe spot
+I 14:54:00.003 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] released Extension plug 64.8 cm from its safe spot
+I 14:54:02.869 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] released Extension plug 16.8 cm from its safe spot
+I 14:54:05.742 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] released Extension plug 0.0 cm from its safe spot
+I 14:54:06.569 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:281] [Play] t=34.2s carry of Extension plug: LEAF hand took 15.5 s; at the modelled pace (walk 1.5 m + 1 s grab + 1 s place) it is 3.5 s
+I 14:54:06.573 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:393] [Play] t=34.2s REACH drop Extension plug on its safe spot: 60 cm away, 160 cm above the floor (eyes at 160 cm)
+I 14:54:06.575 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:386] [Play] t=34.2s PROBLEM [reach] drop Extension plug on its safe spot: at 160 cm, level with or above my eyes
+I 14:54:06.575 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:379] [Play] t=34.2s STEP lift 1: Extension plug (walked 147 cm): 18.7 s (at 34.2 s)
+I 14:54:06.651 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:414] [Play] t=34.3s checkpoint lift1-placed: drawn [Water, Ring, DepthTag, Outline:Extension plug]
+I 14:54:06.808 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] next: School bag
+I 14:54:08.641 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:224] [Play] t=36.3s School bag is out of view; the edge cue (side) points to it
+I 14:54:08.716 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:414] [Play] t=36.4s checkpoint lift2-find: drawn [Water, Ring, DepthTag, EdgeArrow, DottedLine, Outline:School bag, Pin:School bag]
+I 14:54:10.564 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:414] [Play] t=38.2s checkpoint lift2-at-item: drawn [Water, Ring, DottedLine, Outline:School bag, Pin:School bag]
+I 14:54:10.567 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:393] [Play] t=38.2s REACH grab School bag: 70 cm away, 30 cm above the floor (eyes at 160 cm)
+I 14:54:12.703 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] released School bag 197.1 cm from its safe spot
+I 14:54:14.927 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:414] [Play] t=42.6s checkpoint lift2-carrying: drawn [Water, Ring, DepthTag, EdgeArrow, DottedLine, Outline:School bag, Pin:School bag]
+I 14:54:17.159 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] released School bag 149.1 cm from its safe spot
+I 14:54:20.091 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] released School bag 101.1 cm from its safe spot
+I 14:54:23.095 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] released School bag 53.1 cm from its safe spot
+I 14:54:25.962 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] released School bag 5.1 cm from its safe spot
+I 14:54:26.765 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:281] [Play] t=54.4s carry of School bag: LEAF hand took 16.2 s; at the modelled pace (walk 0.8 m + 1 s grab + 1 s place) it is 2.8 s
+I 14:54:26.768 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:393] [Play] t=54.4s REACH drop School bag on its safe spot: 60 cm away, 160 cm above the floor (eyes at 160 cm)
+I 14:54:26.770 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:386] [Play] t=54.4s PROBLEM [reach] drop School bag on its safe spot: at 160 cm, level with or above my eyes
+I 14:54:26.770 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:379] [Play] t=54.4s STEP lift 2: School bag (walked 84 cm): 20.2 s (at 54.4 s)
+I 14:54:26.841 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:414] [Play] t=54.5s checkpoint lift2-placed: drawn [Water, Ring, DepthTag, Outline:School bag]
+I 14:54:27.013 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] state lifting -> allSafe
+I 14:54:28.244 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:414] [Play] t=55.9s checkpoint all-safe: drawn [Water, Ring, DepthTag, EdgeArrow, SwitchGlow]
+I 14:54:28.902 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:188] [Play] t=56.5s the switch glows 29° away; the edge cue (side) points to it
+I 14:54:31.119 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:414] [Play] t=58.8s checkpoint switch: drawn [Water, Ring, DepthTag, SwitchGlow]
+I 14:54:31.122 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:393] [Play] t=58.8s REACH pinch the mains switch: 70 cm away, 140 cm above the floor (eyes at 160 cm)
+I 14:54:31.430 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] state allSafe -> draining
+I 14:54:31.825 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:379] [Play] t=59.5s STEP finding and pinching the switch: 5.1 s (at 59.5 s)
+I 14:54:34.375 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] summary: At Alert, move 2 things first: plug, school bag.
+I 14:54:34.375 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] state draining -> summary
+I 14:54:34.376 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:379] [Play] t=62.1s STEP water draining: 2.6 s (at 62.1 s)
+I 14:54:35.223 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:414] [Play] t=62.9s checkpoint summary: drawn [Summary]
+I 14:54:38.365 [Preview 1] [Assets/Scripts/WaterlineMain.ts:466] [Waterline] state summary -> choose
+I 14:54:38.366 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:379] [Play] t=66.1s STEP summary line on screen: 4.0 s (at 66.1 s)
+I 14:54:38.914 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:414] [Play] t=66.6s checkpoint card-again: drawn [LevelCard]
+I 14:54:38.914 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:79] [Play] ---- step times ----
+I 14:54:38.914 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:80] [Play] tagging (5 pinches): 7.2 s (at 7.2 s)
+I 14:54:38.914 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:80] [Play] finding the river-alert card: 3.5 s (at 10.7 s)
+I 14:54:38.914 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:80] [Play] choosing a level (Alert): 0.9 s (at 11.7 s)
+I 14:54:38.915 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:80] [Play] water rising to 30 cm: 3.9 s (at 15.5 s)
+I 14:54:38.915 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:80] [Play] lift 1: Extension plug (walked 147 cm): 18.7 s (at 34.2 s)
+I 14:54:38.915 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:80] [Play] lift 2: School bag (walked 84 cm): 20.2 s (at 54.4 s)
+I 14:54:38.915 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:80] [Play] finding and pinching the switch: 5.1 s (at 59.5 s)
+I 14:54:38.915 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:80] [Play] water draining: 2.6 s (at 62.1 s)
+I 14:54:38.915 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:80] [Play] summary line on screen: 4.0 s (at 66.1 s)
+I 14:54:38.915 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:81] [Play] ---- problems (2) ----
+I 14:54:38.915 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:82] [Play] PROBLEM [reach] drop Extension plug on its safe spot: at 160 cm, level with or above my eyes
+I 14:54:38.915 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:82] [Play] PROBLEM [reach] drop School bag on its safe spot: at 160 cm, level with or above my eyes
+I 14:54:38.915 [Preview 1] [Assets/Tests/WaterlinePlaythroughScenario.ts:84] [Play] total 66.6 s as played; 41.2 s with carries at the modelled pace
+I 14:54:38.916 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:89] I [DefaultLeafScenarioManager] [ 67.698s]PASSED: playthrough
+I 14:54:38.916 [Preview 1] [Packages/Leaf.lspkg/Utils/common/Logger.ts:89] I [DefaultLeafScenarioManager] [ 67.698s][playthrough] PASSED
+I 14:54:38.920 ${CONFIG_DIR}/Bundle/Plugins/[ChatTool] LEAF Plugin@5.23.0@362f6c78a8b5e47e6431049afb6a7109/dist/main.js:805 log] [LeafPlugin][PluginViewModel] ✅ Scenario playthrough completed successfully.
