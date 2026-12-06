@@ -46,3 +46,9 @@ A design audit against Snap's and the skill pack's design rules found that the t
 > 5. Move the edge arrow slightly inward, about 12° from the centre of view.
 > 6. At Danger only, draw a thin line on the wall at 150 cm with the label "Dec 2021, reported 1.5 m".
 > 7. Re-run all LEAF tests and both playthroughs one at a time, and save the raw log.
+
+## Round 6: a plan, not a score
+
+After the Round 1 live review, where the judges asked whether a similar drill's result read "as a game score":
+
+> The ending line "5 of 5 above water, 1:55" reads like a game score. Replace it with the plan I take away, with no time and no score: "At <level>, move <N> things first: <the first two item names>." Keep it on screen for 4 seconds. Update the LEAF test that reads it and re-run it.

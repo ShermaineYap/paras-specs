@@ -32,7 +32,7 @@ A river reading like "89.00 m" means nothing in your own room. Nobody can pictur
 2. **Choose a level:** Alert 30 cm, Warning 80 cm, Danger 150 cm, named after the Bentong river gauge's levels. Each level floods a different list: 2, 3 or 5 belongings.
 3. **See the water.** It rises through the room at its real height. A ring sits on the water under your head, and the tag reads the depth off your body: "up to your hips", "up to your chin". At Danger a line on the wall marks the reported 2021 depth. Crouch, and your eyes go under.
 4. **Lift the lowest thing first.** One item glows amber, with a dotted line up to its pin on the cabinet. Grab, carry, release: it snaps green and the next one lights up. An edge arrow and a splash point to anything behind you.
-5. **Mains off, and done.** The water drains, the rain turns to morning birds, and one line says "5 of 5 above water".
+5. **Mains off, and done.** The water drains, the rain turns to morning birds, and one line gives you the plan to take away: "At Alert, move 2 things first: plug, school bag."
 
 **It's your room, not a game level.** The living room in the preview is a stand-in, because this hackathon runs in Lens Studio's preview. On real glasses the water is drawn through the room you're standing in, and what you take away is a plan for your own home: what to move, in which order, at which river level.
 
@@ -51,6 +51,7 @@ A river reading like "89.00 m" means nothing in your own room. Nobody can pictur
 - **The first seconds.** Restarting the preview flashed every panel at once, and nothing told a first-time user what to do. Now one line says "Look down. Pinch the things you'd save."
 - **Moments with no cue.** I wrote a seventh LEAF scenario that plays the whole Lens as a first-time user, acting only on what's in view or what a cue points to. It found four moments with no cue: the sideboard items, the level card appearing behind you, the switch glowing out of view, and the depth tag hidden by the cabinet. All four are fixed.
 - **The cues that matter most were the weakest.** Under the water, the amber outline turned pale olive, and the depth tag was the faintest text in the Lens. Round 5 drew the amber after the water and moved the tag onto a plate, larger and further away.
+- **A plan, not a score.** The ending first said "5 of 5 above water, 1:55". After the judges said a similar earthquake drill's result read like a game score, I changed it to the plan you take away: "At Alert, move 2 things first: plug, school bag."
 - **A stable editor.** Lens Studio closed several times in long runs. An extra preview-hand package froze the editor with a hidden permission pop-up, so it came out. After that, every test ran one at a time, with the project saved first.
 
 ## Accomplishments that I'm proud of

@@ -138,6 +138,8 @@ The brief above is the approved plan, unchanged. These are the changes made duri
 - **Flood mark (round 5):** at Danger only, a thin line on the wall at 150 cm with the label "Dec 2021, reported 1.5 m".
 - **Body words (round 5):** a "hips" landmark at 50% of eye height was added, so 80 cm reads "up to your hips".
 
+**Ending (round 6):** the summary line no longer shows a count and a time ("5 of 5 above water, 1:48" in the brief). It shows the plan to take away: "At <level>, move <N> things first: <first two items>."
+
 **Done criteria and tests**
 - Criterion 5 is tested as two scenarios, the ending (`c5-ending`) and the quiet start (`c5b-quiet-before-level`).
 - A seventh scenario, `playthrough`, plays the whole Lens as a first-time user at Danger and at Alert and checks that every step has a cue. It found the four missing cues fixed in round 4.

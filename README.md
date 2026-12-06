@@ -51,7 +51,7 @@ Waterline is something you walk through **on a dry day, before the alert**, to s
 2. **Choose a level.** A card with three big buttons, named after the levels on the Sungai Bentong river gauge: **Alert 30 cm, Warning 80 cm, Danger 150 cm**. Each level floods a different list: 2, 3 or 5 belongings.
 3. **See the water.** A pale glowing surface rises through the room in about 4 seconds, with rain and a low rush. A ring sits on the water under your head and follows you. The tag reads the depth off your body: "Water here: 150 cm, up to your chin". At Danger a line on the wall marks the reported 2021 depth. Crouch, and the moment your eyes go under, the view turns cool and muffled.
 4. **Lift the lowest thing first.** Exactly one item glows amber, with a dotted line up to its own glowing pin on the cabinet. Grab it, carry it, release it near the pin: it snaps, turns green with a soft tick, and the next lowest item lights up. If the next one is out of view, an edge arrow and a splash from its direction point you there.
-5. **Mains off, and done.** When everything is safe, the wall switch glows. One pinch: a click, the water drains, the rain fades into morning birds, and one line stays for 4 seconds ("5 of 5 above water" and the time taken). Then everything disappears and the level card comes back, so you can try another level.
+5. **Mains off, and done.** When everything is safe, the wall switch glows. One pinch: a click, the water drains, the rain fades into morning birds, and one line stays for 4 seconds with the plan to take away: "At Alert, move 2 things first: plug, school bag." No score, no time. Then everything disappears and the level card comes back, so you can try another level.
 
 ![The flow in five frames: tag, choose a level, see the water, lift the lowest first, switch off and done](devpost/gallery/03-flow.png)
 
@@ -96,7 +96,7 @@ The brief has five done criteria. Each has a LEAF scenario in `Assets/Tests/` (c
 | 2 | The ring stays under the head; crouching under the surface turns on the underwater state within 0.3 s; the body word changes | `c2-body` | ring within 5 cm over a 200 cm walk; underwater on in 0.089 s, off in 0.104 s; "up to your chin" becomes "over your head" |
 | 3 | One item asks for attention, always the lowest; the arrow shows only when it's out of view | `c3-one-thing` | at each of 5 steps: 1 amber item, 1 pin, 1 line; arrow on when facing away, off once the item is in view |
 | 4 | Released within 10 cm of its pin, an item snaps and turns green; anywhere else it stays amber | `c4-snap` | 6.0 cm away: snapped and turned green; 166.3 cm away: stayed amber; depth tag hidden in all 64 frames of the carry |
-| 5a | After the switch, the water drains within 4 s, the summary shows and hides, and only the level card remains at 9 s | `c5-ending` | drained in 3.23 s; summary on for 4.00 s; only the level card at 9.00 s |
+| 5a | After the switch, the water drains within 4 s, the ending line shows and hides, and only the level card remains at 9 s | `c5-ending` | drained in 3.08 s; "At Alert, move 2 things first: plug, school bag." on for 3.98 s; only the level card at 9.02 s (round 6 run) |
 | 5b | Before a level is pressed, nothing else is visible | `c5b-quiet-before-level` | all 357 frames of the first 8 s: only the hint line and its chevron; card shown 1.05 s after the fifth tick fades |
 
 A seventh scenario, `playthrough`, plays the whole Lens as a first-time user at Danger and at Alert. It acts only on what is in view or what a cue points to, and **every step at both levels had a cue**. LEAF's simulated hand carries slowly, so the run took 137.3 s at Danger and 70.9 s at Alert as played. With a person's carrying speed modelled instead (1 m/s, plus 1 s to grab and 1 s to place), it comes to about 65 s and 41 s.
@@ -110,6 +110,8 @@ I fixed the Lens with design notes, not code. CLAD made each change and re-ran t
 3. **Round 3, the first seconds.** Restarting the preview showed the summary, the depth tag and the level card all at once for a few seconds, and nothing told a first-time user what to do. Every panel now starts hidden, and one line says "Look down. Pinch the things you'd save."
 4. **Round 4, a cue at every step.** A LEAF playthrough found four moments with no cue: the sideboard items after the third tag, the level card appearing behind you, the switch glowing out of view, and the depth tag clipped by the cabinet. Each now has a cue.
 5. **Round 5, the cues that matter most.** A design audit found the amber outline turned pale olive under the water and the depth tag was the smallest, faintest text in the Lens. The amber now draws after the water. The tag sits on a plate, larger, 100 cm ahead, follows with a soft lag and hides while you carry. A hips landmark was added, the card waits until the last tick fades, and a line on the wall marks the reported 2021 depth.
+
+After the judges' Round 1 live review came one more change (round 6): the ending used to say "5 of 5 above water, 1:55", which reads like a game score. It now shows the plan to take away: "At Alert, move 2 things first: plug, school bag."
 
 Before that, reading the draft brief, I made two changes before approving it: I moved two belongings up to a sideboard so the three levels give different lists, and turned the depth tag's fixed phrase into a body word.
 
